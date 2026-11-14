@@ -32,6 +32,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import com.concinnity.tfcbiomegen.api.BiomeAPI;
 import com.concinnity.tfcbiomegen.api.BiomeEnums;
+import com.konotop.stratatech.BopBiomeIntegration.BopBiomeIntegration;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(stratatech.MOD_ID)
@@ -43,26 +44,9 @@ public class stratatech {
 
 
     public stratatech(IEventBus modEventBus, ModContainer modContainer) {
-        BiomeAPI.init(modEventBus, stratatech.MOD_ID);
-
-        var lavender = BiomeAPI.registerBiome(
-                stratatech.MOD_ID, "lavender_field",
-                BiomeAPI.parseHeightmap("plains"),
-                BiomeEnums.Surface.NORMAL,
-                BiomeEnums.RiverBlend.FLOODPLAIN,
-                true
-
-        );
-
-        BiomeAPI.place(lavender)
-                .replaces(BiomeEnums.Layer.PLAINS)
-                .temperature(-20f, 30f)
-                .rainfall(0f, 500f)
-                .rarity(0.5f)
-                .register();
+        BopBiomeIntegration.register(modEventBus, MOD_ID);
 
         modEventBus.addListener(this::commonSetup);
-
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
