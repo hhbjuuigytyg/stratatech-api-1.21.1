@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "#tfc:in_biome/surface_decoration/plains",
     "biomesoplenty:flower_lavender",
     "biomesoplenty:patch_tall_lavender",
     "biomesoplenty:trees_lavender_field"

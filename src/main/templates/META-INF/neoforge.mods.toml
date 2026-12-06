@@ -91,3 +91,24 @@ Example mod description.
 # stop your mod loading on the server for example.
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"
+
+[[dependencies.${mod_id}]]
+modId = "tfcbiomegen"
+type = "required"
+versionRange = "[1.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "tfc"
+type = "required"
+versionRange = "[4.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "biomesoplenty"
+type = "required"
+versionRange = "[21.1.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

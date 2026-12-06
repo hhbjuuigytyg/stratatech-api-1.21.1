@@ -4,7 +4,6 @@ import java.util.List;
 
 import com.concinnity.tfcbiomegen.api.BiomeAPI;
 import com.concinnity.tfcbiomegen.api.BiomeEnums;
-import com.konotop.stratatech.stratatech;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
@@ -34,16 +33,17 @@ public final class BopBiomeIntegration {
 
     private static final List<BiomeDef> BIOMES = List.of(
             new BiomeDef(
-                    "lavender_field", "plains",
-                    BiomeEnums.Surface.NORMAL,
-                    BiomeEnums.RiverBlend.FLOODPLAIN,
-                    true,
+                    "origin_valley", "hills",
+                    BiomeEnums.Surface.ROCKY,
+                    BiomeEnums.RiverBlend.BANKED,
+                    false,
                     List.of(
-                            new Placement(BiomeEnums.Layer.PLAINS, 5f, 18f, 150f, 300f, 0.05f),
-                            new Placement(BiomeEnums.Layer.HILLS, 0f, 12f, 200f, 350f, 0.03f)
+                            new Placement(BiomeEnums.Layer.HILLS, -20f, 30f, 0f, 500f, 1.0f)
                     )
             )
-            // , new BiomeDef("другой_биом", ...)
+
+
+
     );
 
     /** Вызывать один раз из конструктора главного класса мода. */
@@ -59,7 +59,6 @@ public final class BopBiomeIntegration {
                     def.riverBlend(),
                     def.spawnable()
             );
-
             for (Placement p : def.placements()) {
                 BiomeAPI.place(biome)
                         .replaces(p.layer())
