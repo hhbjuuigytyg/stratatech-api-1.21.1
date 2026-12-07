@@ -1,0 +1,86 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.95,
+  "downfall": 0.9,
+  "effects": {
+    "fog_color": 12638463,
+    "foliage_color": 9165671,
+    "grass_color": 7318096,
+    "sky_color": 7842047,
+    "water_color": 6467460,
+    "water_fog_color": 794908,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "minecraft:music.overworld.swamp"
+    }
+  },
+  "carvers": {
+    "air": [
+      "tfc:cave",
+      "tfc:deep_cave",
+      "tfc:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "#tfc:in_biome/all_lakes"
+    ],
+    [
+      "#tfc:in_biome/underground_structures"
+    ],
+    [
+      "#tfc:in_biome/surface_structures"
+    ],
+    [
+      "#tfc:in_biome/strongholds"
+    ],
+    [],
+    [],
+    [
+      "#tfc:in_biome/underground_decoration"
+    ],
+    [],
+    [
+      "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:seagrass_swamp",
+      "biomesoplenty:trees_bayou",
+      "biomesoplenty:patch_cattail_normal",
+      "biomesoplenty:patch_fern_8",
+      "biomesoplenty:patch_large_fern_normal",
+      "biomesoplenty:patch_lily_pad_10",
+      "biomesoplenty:patch_grass_12",
+      "tfc:plant/water_taro",
+      "tfc:plant/duckweed",
+      "tfc:plant/coontail",
+      "tfc:plant/eel_grass"
+    ],
+    [
+      "#tfc:in_biome/top_layer_modification"
+    ]
+  ],
+  "spawners": {
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
+    ],
+    "creature": [
+      { "type": "minecraft:pig", "weight": 10, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:frog", "weight": 10, "minCount": 2, "maxCount": 5 }
+    ],
+    "underground_water_creature": [
+      { "type": "minecraft:glow_squid", "weight": 10, "minCount": 4, "maxCount": 6 }
+    ]
+  },
+  "spawn_costs": {}
+}

@@ -3,7 +3,9 @@
   "config": {
     "blocks": [
       {
-        "replace": "tfc:rock/raw/granite",
+        "replace": [
+          "tfc:rock/raw/granite"
+        ],
         "with": [
           { "block": "tfc:ore/rich_native_copper/granite", "weight": 1 }
         ]

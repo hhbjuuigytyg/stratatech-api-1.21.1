@@ -1,0 +1,73 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.6,
+  "downfall": 0.6,
+  "effects": {
+    "fog_color": 12638463,
+    "sky_color": 8037887,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "minecraft:music.overworld.jagged_peaks"
+    }
+  },
+  "carvers": {
+    "air": [
+      "tfc:cave",
+      "tfc:deep_cave",
+      "tfc:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "#tfc:in_biome/all_lakes"
+    ],
+    [
+      "#tfc:in_biome/underground_structures"
+    ],
+    [
+      "#tfc:in_biome/surface_structures"
+    ],
+    [
+      "#tfc:in_biome/strongholds"
+    ],
+    [],
+    [],
+    [
+      "#tfc:in_biome/underground_decoration"
+    ],
+    [],
+    [
+      "minecraft:glow_lichen",
+      "biomesoplenty:crag_moss",
+      "biomesoplenty:crag_splatter",
+      "biomesoplenty:patch_grass_12",
+      "biomesoplenty:patch_tall_grass_24"
+    ],
+    [
+      "#tfc:in_biome/top_layer_modification"
+    ]
+  ],
+  "spawners": {
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
+    ],
+    "creature": [
+      { "type": "minecraft:goat", "weight": 10, "minCount": 4, "maxCount": 6 }
+    ],
+    "underground_water_creature": [
+      { "type": "minecraft:glow_squid", "weight": 10, "minCount": 4, "maxCount": 6 }
+    ]
+  },
+  "spawn_costs": {}
+}

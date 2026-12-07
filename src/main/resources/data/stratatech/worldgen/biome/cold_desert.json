@@ -1,0 +1,69 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.25,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 12638463,
+    "foliage_color": 11904876,
+    "grass_color": 11375460,
+    "sky_color": 8233983,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    }
+  },
+  "carvers": {
+    "air": [
+      "tfc:cave",
+      "tfc:deep_cave",
+      "tfc:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "#tfc:in_biome/all_lakes"
+    ],
+    [
+      "minecraft:amethyst_geode",
+      "#tfc:in_biome/underground_structures",
+      "biomesoplenty:cold_desert_rocks"
+    ],
+    [
+      "#tfc:in_biome/surface_structures"
+    ],
+    [
+      "#tfc:in_biome/strongholds"
+    ],
+    [],
+    ["#tfc:in_biome/veins"],
+    [
+      "#tfc:in_biome/underground_decoration"
+    ],
+    [],
+    [
+      "minecraft:glow_lichen",
+      "biomesoplenty:wasteland_grass_1"
+    ],
+    [
+      "#tfc:in_biome/top_layer_modification"
+    ]
+  ],
+  "spawners": {
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
+    ],
+    "creature": [
+      { "type": "minecraft:polar_bear", "weight": 1, "minCount": 1, "maxCount": 2 },
+      { "type": "minecraft:wolf", "weight": 2, "minCount": 2, "maxCount": 4 }
+    ],
+    "underground_water_creature": [
+      { "type": "minecraft:glow_squid", "weight": 10, "minCount": 4, "maxCount": 6 }
+    ]
+  },
+  "spawn_costs": {}
+}
