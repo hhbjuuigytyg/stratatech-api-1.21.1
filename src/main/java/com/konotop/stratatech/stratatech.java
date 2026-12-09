@@ -1,5 +1,4 @@
 package com.konotop.stratatech;
-
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -39,8 +38,10 @@ import com.konotop.stratatech.BopBiomeIntegration.BopBiomeIntegration;
 public class stratatech {
     // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "stratatech";
+
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
+
 
 
     public stratatech(IEventBus modEventBus, ModContainer modContainer) {

@@ -27,32 +27,18 @@
       "tfc:cave",
       "tfc:deep_cave",
       "tfc:canyon"
-    ]
+    ],
+    "liquid": []
   },
   "features": [
+    "#tfc:in_biome/erosion",
+    "#tfc:in_biome/all_lakes",
     [],
-    [
-      "#tfc:in_biome/all_lakes"
-    ],
-    [
-      "#tfc:in_biome/underground_structures"
-    ],
-    [
-      "#tfc:in_biome/surface_structures"
-    ],
-    [
-      "#tfc:in_biome/strongholds"
-    ],
-    [],
-    [
-      "stratatech:vein/copper_vein"
-    ],
-    [
-      "#tfc:in_biome/underground_decoration"
-    ],
-    [
-      "#tfc:in_biome/underground_decoration"
-    ],
+    "#tfc:in_biome/underground_structures",
+    "#tfc:in_biome/surface_structures",
+    "#tfc:in_biome/strongholds",
+    "#tfc:in_biome/veins",
+    "#tfc:in_biome/underground_decoration",
     [],
     [
       "minecraft:glow_lichen",
@@ -63,17 +49,17 @@
       "biomesoplenty:patch_icy_iris",
       "biomesoplenty:patch_grass_12"
     ],
-    [
-      "#tfc:in_biome/top_layer_modification"
-    ]
+    "#tfc:in_biome/top_layer_modification"
   ],
   "spawners": {
     "ambient": [
       { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
     ],
     "creature": [
-      { "type": "minecraft:sheep", "weight": 12, "minCount": 4, "maxCount": 4 },
-      { "type": "minecraft:fox", "weight": 8, "minCount": 2, "maxCount": 4 }
+      { "type": "tfc:sheep", "weight": 1, "minCount": 1, "maxCount": 4 },
+      { "type": "tfc:cow",   "weight": 1, "minCount": 1, "maxCount": 4 },
+      { "type": "tfc:deer",  "weight": 3, "minCount": 2, "maxCount": 4 },
+      { "type": "tfc:fox","weight": 3, "minCount": 1, "maxCount": 4 }
     ],
     "underground_water_creature": [
       { "type": "minecraft:glow_squid", "weight": 10, "minCount": 4, "maxCount": 6 }

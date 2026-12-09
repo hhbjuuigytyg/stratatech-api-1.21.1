@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#stratatech:is_tfc_custom",
+  "features": "#tfc:in_biome/veins",
+  "step": "underground_ores"
+}

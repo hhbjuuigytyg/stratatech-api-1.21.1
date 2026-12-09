@@ -21,28 +21,18 @@
       "tfc:cave",
       "tfc:deep_cave",
       "tfc:canyon"
-    ]
+    ],
+    "liquid": []
   },
   "features": [
+    "#tfc:in_biome/erosion",
+    "#tfc:in_biome/all_lakes",
     [],
-    [
-      "#tfc:in_biome/all_lakes",
-      "biomesoplenty:lake_water"
-    ],
-    [
-      "#tfc:in_biome/underground_structures"
-    ],
-    [
-      "#tfc:in_biome/surface_structures"
-    ],
-    [
-      "#tfc:in_biome/strongholds"
-    ],
-    [],
-    ["#tfc:in_biome/veins"],
-    [
-      "#tfc:in_biome/underground_decoration"
-    ],
+    "#tfc:in_biome/underground_structures",
+    "#tfc:in_biome/surface_structures",
+    "#tfc:in_biome/strongholds",
+    "#tfc:in_biome/veins",
+    "#tfc:in_biome/underground_decoration",
     [],
     [
       "minecraft:glow_lichen",

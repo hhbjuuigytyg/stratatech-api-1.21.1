@@ -177,7 +177,135 @@ public final class BopBiomeIntegration {
                             // Плато — засушливые плоскогорья с кактусами и сухими кустами
                             new Placement(BiomeEnums.Layer.PLATEAU, 16f, 28f, 30f, 120f, 0.5f)
                     )
+            ),
+            new BiomeDef(
+                    "dune_beach", "plains",
+                    BiomeEnums.Surface.GRASSY_DUNES, // песчаные дюны с травянистым покровом, идеальные для морского овса
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // пологие песчаные отмели в местах впадения рек
+                    false,
+                    List.of(
+                            // Равнины — прибрежные песчаные полосы и пологие дюны
+                            new Placement(BiomeEnums.Layer.PLAINS, 10f, 24f, 120f, 320f, 0.7f),
+                            // Низины — влажные приморские участки за линией прибоя
+                            new Placement(BiomeEnums.Layer.LOWLANDS, 11f, 25f, 130f, 340f, 0.6f)
+                    )
+            ),
+            new BiomeDef(
+                    "field", "plains",
+                    BiomeEnums.Surface.NORMAL, // плодородный луговой дёрн для разнотравья и цветов
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // широкие пологие речные долины и луга
+                    false,
+                    List.of(
+                            // Равнины — основной рельеф для просторных цветущих полей
+                            new Placement(BiomeEnums.Layer.PLAINS, 6f, 18f, 200f, 380f, 0.85f),
+                            // Пологие холмы — живописные луговые увалы с редкими рощами
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 5f, 17f, 210f, 390f, 0.7f),
+                            // Низины — влажные приречные луга
+                            new Placement(BiomeEnums.Layer.LOWLANDS, 7f, 19f, 220f, 400f, 0.5f)
+                    )
+
+            ),
+            new BiomeDef(
+                    "fir_clearing", "rolling_hills",
+                    BiomeEnums.Surface.NORMAL, // стандартный лесной дёрн для светлых пихтовых полян
+                    BiomeEnums.RiverBlend.BANKED, // выраженные берега рек в умеренно-прохладном лесном поясе
+                    false,
+                    List.of(
+                            // Пологие холмы — основной рельеф для пихтовых просек и редколесий
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 2f, 14f, 180f, 360f, 0.8f),
+                            // Равнины — открытые травянистые поляны среди пихт
+                            new Placement(BiomeEnums.Layer.PLAINS, 3f, 15f, 170f, 340f, 0.7f),
+                            // Холмы — переходная зона к более густым хвойным лесам
+                            new Placement(BiomeEnums.Layer.HILLS, 1f, 13f, 190f, 380f, 0.6f)
+                    )
+            ),
+            new BiomeDef(
+                    "floodplain", "lowlands",
+                    BiomeEnums.Surface.LOWLANDS, // влажная низинная поверхность для затапливаемых пойм
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // широкие мелководные разливы рек
+                    false,
+                    List.of(
+                            // Низины — основной рельеф для затопленных тропических пойм
+                            new Placement(BiomeEnums.Layer.LOWLANDS, 18f, 30f, 340f, 500f, 0.9f),
+                            // Равнины — влажные приречные долины дождевых лесов
+                            new Placement(BiomeEnums.Layer.PLAINS, 19f, 30f, 350f, 500f, 0.7f)
+                    )
+            ),
+            new BiomeDef(
+                    "forested_field", "rolling_hills",
+                    BiomeEnums.Surface.NORMAL, // плодородный лесостепной дёрн для луговых цветов и дубовых рощ
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // пологие зелёные речные долины
+                    false,
+                    List.of(
+                            // Пологие холмы — основной рельеф для лесистых полей и перелесков
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 5f, 17f, 210f, 390f, 0.85f),
+                            // Равнины — переходная зона от открытых полей к лесам
+                            new Placement(BiomeEnums.Layer.PLAINS, 6f, 18f, 200f, 380f, 0.7f),
+                            // Холмы — более густые лесные массивы на возвышенностях
+                            new Placement(BiomeEnums.Layer.HILLS, 4f, 16f, 220f, 400f, 0.55f)
+                    )
+            ),
+            new BiomeDef(
+                    "fungal_jungle", "lowlands",
+                    BiomeEnums.Surface.LOWLANDS, // влажная, богатая органикой почва для мицелия и гигантских грибов
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // заболоченные тропические речные берега с тростником
+                    false,
+                    List.of(
+                            // Низины — основной рельеф для влажных грибных джунглей
+                            new Placement(BiomeEnums.Layer.LOWLANDS, 19f, 30f, 340f, 500f, 0.85f),
+                            // Равнины — густые экваториальные леса с мицелием и поганками
+                            new Placement(BiomeEnums.Layer.PLAINS, 20f, 30f, 350f, 500f, 0.7f),
+                            // Пологие холмы — заросшие грибами тропические возвышенности
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 18f, 29f, 330f, 490f, 0.5f)
+                    )
+            ),
+            new BiomeDef(
+                    "grassland", "rolling_hills",
+                    BiomeEnums.Surface.NORMAL, // плодородный травянистый дёрн для открытых пастбищ и лугов
+                    BiomeEnums.RiverBlend.FLOODPLAIN, // пологие зелёные речные долины, удобные для тростника
+                    false,
+                    List.of(
+                            // Пологие холмы — основной волнистый рельеф для травянистых лугов
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 8f, 20f, 180f, 360f, 0.85f),
+                            // Равнины — широкие открытые степи и пастбища
+                            new Placement(BiomeEnums.Layer.PLAINS, 9f, 21f, 170f, 350f, 0.8f),
+                            // Холмы — возвышенные луговые увалы
+                            new Placement(BiomeEnums.Layer.HILLS, 7f, 19f, 190f, 380f, 0.6f)
+                    )
+            ),
+            new BiomeDef(
+                    "gravel_beach", "plains",
+                    BiomeEnums.Surface.SHORE_ROCKY, // каменисто-галечное побережье из булыжника и гравия
+                    BiomeEnums.RiverBlend.BANKED, // чёткие галечные берега при впадении рек в море
+                    false,
+                    List.of(
+                            // Низины — прибрежные полосы и галечные отмели
+                            new Placement(BiomeEnums.Layer.LOWLANDS, 2f, 15f, 150f, 350f, 0.7f),
+                            // Равнины — пологие каменистые берега
+                            new Placement(BiomeEnums.Layer.PLAINS, 3f, 16f, 140f, 340f, 0.6f)
+                    )
+            ),
+            new BiomeDef(
+                    "highland", "highlands",
+                    BiomeEnums.Surface.ROCKY, // травянистая почва с частыми выходами камня и валунами
+                    BiomeEnums.RiverBlend.TALL_BANKED, // глубокие крутые речные долины возвышенностей
+                    false,
+                    List.of(
+                            // Высокогорья — основной рельеф для травянистых нагорий со скалами
+                            new Placement(BiomeEnums.Layer.HIGHLANDS, 5f, 18f, 180f, 380f, 0.85f),
+                            // Холмы — открытые ветреные предгорья с высокой травой
+                            new Placement(BiomeEnums.Layer.HILLS, 6f, 19f, 170f, 360f, 0.75f),
+                            // Старые горы — сглаженные травянистые хребты
+                            new Placement(BiomeEnums.Layer.OLD_MOUNTAINS, 4f, 17f, 190f, 390f, 0.6f)
+                    )
             )
+
+
+
+
+
+
+
 
 
 
