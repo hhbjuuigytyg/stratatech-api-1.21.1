@@ -42,8 +42,8 @@ public final class BopBiomeIntegration {
                             new Placement(BiomeEnums.Layer.PLAINS, 12f, 26f, 100f, 240f, 0.4f),
                             new Placement(BiomeEnums.Layer.HILLS, 12f, 26f, 100f, 240f, 0.4f)
                     )
-            ),
-
+            )
+            /*
             new BiomeDef(
                     "aspen_glade", "rolling_hills",
                     BiomeEnums.Surface.LOWLANDS,
@@ -298,7 +298,7 @@ public final class BopBiomeIntegration {
                             // Старые горы — сглаженные травянистые хребты
                             new Placement(BiomeEnums.Layer.OLD_MOUNTAINS, 4f, 17f, 190f, 390f, 0.6f)
                     )
-            )
+            ) */
 
 
 
